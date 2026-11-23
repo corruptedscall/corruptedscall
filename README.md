@@ -1,6 +1,6 @@
 <p align="center"> <a href="https://hits.sh/github.com/corruptedscall/"><img alt="Hits" src="https://hits.sh/github.com/corruptedscall.svg?style=for-the-badge&label=BITE%20COUNT&color=7faf49"/></a> </p>
 
-<p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ⊹ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤ ⊹ㅤㅤ<a href=https://corruptedscall.atabook.org/>atabook</a> </p>  
+<p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ⊹ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤ ⊹ㅤㅤ<a href=https://corruptedscall.atabook.org/>atabook</a>ㅤㅤ⊹ㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
 
 <div align="center">
   <table>
