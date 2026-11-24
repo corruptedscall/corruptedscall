@@ -74,3 +74,5 @@ gallery is where i can post my art, animations and things! <p></p>
  </tr>
   </table>
 </div>
+
+<p align="center"> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
