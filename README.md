@@ -24,11 +24,10 @@
 <details>
 <summary> $${\color{#51632c}before  you }$$ $${\color{#d1ff8c}interact   ! }$$ <img height="20" alt="tumblr_cfca60c0bffd9d698531ce8506ee03fe_ce6dea65_75" src="https://github.com/user-attachments/assets/6fb34b3c-c72c-4c64-a4a5-6dcc83b1cb16" />  </summary>
 </div>
-iwc (interact with caution n care) ::  if you want to interact w me! I'm very insensitive in some words... flirting is not alright since i don't really like it unless you are my close friend, i am also suspected BPD, so please int w care!   <p> </p>  
-yumeshipping ::  i am an selective yumeshipper which i only confirm a specific people and close people, but if you're a voidsharing, or a nonsharing, iwc. yumeship are in strawpage.     <p> </p>  
+iwc (interact with caution n care) ::  if you want to interact w me! I'm very insensitive in some words... flirting is not alright since i don't really like it unless you are my close friend, i am also suspected BPD, so please int w care! <p> </p>  
+yumeshipping ::  i am an selective yumeshipper which i only confirm a specific people and close people, but if you're a voidsharing, or a nonsharing, iwc. yumeship are in strawpage. <p> </p>  
 dni :: basic dni, dni under 13, t.r.a.s.h ( Transphobic, racist, ableist, sexist, or homophobic ), cults / weird religion clans, groomers.   <p> </p>  
-due to a few past incidents, i would like to clarify that i struggle with communication and may unintentionally make people around me uncomfortable. i have difficulty managing my emotions, which can shift very quickly, causing me to become upset or frustrated easily. i also tend to repeat myself excessively, which may become tiring or uncomfortable for others. if i ever get off track, please remind me or gently redirect me. i can also be overly energetic, anxious, and unintentionally overwhelming at times. i sincerely appreciate your patience and understanding. i am so tired & easily bothered what i am doing in the past, for now i've became stricter.   <p> </p>
-  
+due to a few past incidents, i would like to clarify that i struggle with communication and may unintentionally make people around me uncomfortable. i have difficulty managing my emotions, which can shift very quickly, causing me to become upset or frustrated easily. i also tend to repeat myself excessively, which may become tiring or uncomfortable for others. if i ever get off track, please remind me or gently redirect me. i can also be overly energetic, anxious, and unintentionally overwhelming at times. i sincerely appreciate your patience and understanding. i am so tired & easily bothered what i am doing in the past, for now i've became stricter.   
 if i am in a bad mood i might switch up to nv, and sudden cvt / cvd so please note that when my energy reached 0% if im snuggling to cover myself to you, you're fine. <p> </p>
 sometime i use we/us when i get upset too much. <p></p>
 </details>
