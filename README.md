@@ -41,15 +41,15 @@ sometime i use we/us when i get upset too much. <p></p>
      ✧    shoutout to!
 my oomf, and <a href=https://github.com/pawsacrosstheworld>paws across the world</a> !! <p></p>
      ✧    getting to know!
-  <a href=https://github.com/100bottlesofglue>100bottlesofglue</a>, <a href=https://github.com/Beetlesarecoolerthanme>Beetlesarecoolerthanme</a>, <a href=https://github.com/M0URNINGC0NFESSI0N>M0URNINGC0NFESSI0N</a>, <a href=https://github.com/Pathogen-Interface>Pathogen-Interface</a> <p></p>
- ( lmk if you dont want to get pinged or mentioned here by send gimmicks in strawpage. ) <p></p>
+  <a href=https://github.com/100bottlesofglue>100bottlesofglue</a>, <a href=https://github.com/Beetlesarecoolerthanme>Beetlesarecoolerthanme</a>, <a href=https://github.com/M0URNINGC0NFESSI0N>M0URNINGC0NFESSI0N</a>, <a href=https://github.com/Pathogen-Interface>Pathogen-Interface</a>, <a href=https://github.com/trainrush>trainrush</a> <p></p>
+ ( lmk if you dont want to get pinged or mentioned here by send gimmicks in strawpage, we dont bite!... ) <p></p>
   
 <img width="100" src="https://github.com/user-attachments/assets/9246c3b2-19e0-4d94-ae04-7e20701805ff"/>
 </details>
 <details>
 <summary> $${\color{#51632c}venomshank }$$ $${\color{#d1ff8c}gallery     ! }$$   <img height="20" alt="tumblr_c055e94696adbbaa68960afa7c6a71b0_45586e85_75" src="https://github.com/user-attachments/assets/80d2094a-243f-4273-8ede-b36223a2473f" />  </summary> 
 </div>
-gallery is where i can post my art, animations and things! <p></p>
+gallery is where i can post my art, animations and things! i would like to draw oomf of course so stay tuned!<p></p>
 11/21/2026
   <img height="300" alt="image" src="https://github.com/user-attachments/assets/c2297eb2-9b2d-44cc-8537-725e2df9757b" />
 
