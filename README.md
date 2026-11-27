@@ -6,7 +6,7 @@
 <div align="center">
   <table>
     <tr>
-<td> <div align="center"> <img height="500" alt="Untitled144_20261118153906" src="https://github.com/user-attachments/assets/9e97056c-28ad-47ab-bea1-de467bf6bd13" /> <p></p>
+<td> <div align="center"> <img height="300" alt="Untitled144_20261118153906" src="https://github.com/user-attachments/assets/9e97056c-28ad-47ab-bea1-de467bf6bd13" /> <p></p>
   <div align="center"> $${\color{#8EC05C}busy ㅤㅤ   being  ㅤㅤ  𖹭  ㅤㅤ   yours   ㅤㅤ  to ㅤㅤ ⊹   ㅤㅤ  ˖  ㅤㅤ fall }$$ <p></p>
   $${\color{#a0ff33}sheㅤㅤ /ㅤㅤ herㅤㅤ/ㅤㅤ any}$$   $${\color{#aaff6e}::}$$ ㅤㅤㅤㅤ  $${\color{#4f8a32}so ㅤㅤ468}$$  ㅤㅤ $${\color{#d2ff8a}˖ㅤㅤ᯽ ݁ㅤㅤ˖}$$  <p></p>
   $${\color{#a0ff33}suspected:}$$  ㅤㅤ     $${\color{#51632c}, ㅤㅤ  ⊹  ㅤㅤ ᯽  ㅤㅤ .}$$  <img width="20" height="20" alt="917n9s" src="https://github.com/user-attachments/assets/0e01a185-6887-4568-9ab7-4307270813ee" />      ㅤㅤ  $${\color{#a0ff33}adhd  ㅤㅤ    ⊹   ㅤㅤ   bpd}$$ <p></p>
@@ -35,12 +35,14 @@ sometime i use we/us when i get upset too much. <p></p>
 <details>
 <summary> $${\color{#51632c}trusted }$$ $${\color{#d1ff8c}alliances    ! }$$   <img height="22" alt="tumblr_6f21f21ae2c88fb64711d3a45842571c_918b7b62_75" src="https://github.com/user-attachments/assets/139af3be-ed79-4d2c-86b4-c8686cbd7a00" />  </summary> 
 </div>
-   <a href=https://rentry.co/ro9loxians>the rob10xians</a>  ✧  ꒰১ <a href=https://github.com/pwppy>rhett/kiki</a>  <a href=https://github.com/healrr>sword</a>  <a href=https://github.com/clockworkclover>kaito</a>  <a href=https://github.com/deviousduoz>jay</a>  <a href=https://github.com/202xyuri>null</a>  <a href=https://github.com/casino-flush>chance</a>  <a href=https://github.com/prizeflush>elli</a>  <a href=https://github.com/TheTrueEyecollective>scythe/grapplinghook</a>  &  <a href=https://github.com/Gr1mzR0se>scarlet</a> ໒꒱
-<div>
-  best couple :  <a href=https://github.com/callsign8802>casign</a> & <a href=https://github.com/doomed-potential>jague</a>  
-        <p>
-         shoutout to ,greenames,<a href=https://ponytown.fandom.com/wiki/Paws_Across_The_World>paws across the world</a> !! </div>
- 
+     ✧    <a href=https://rentry.co/ro9loxians>the rob10xians!</a> <p></p>
+  ꒰১ <a href=https://github.com/pwppy>rhett/kiki</a>  <a href=https://github.com/healrr>sword</a>  <a href=https://github.com/clockworkclover>kaito</a>  <a href=https://github.com/deviousduoz>jay</a>  <a href=https://github.com/202xyuri>null</a>  <a href=https://github.com/casino-flush>chance</a>  <a href=https://github.com/prizeflush>elli</a>  <a href=https://github.com/TheTrueEyecollective>scythe/grapplinghook</a>  &  <a href=https://github.com/Gr1mzR0se>scarlet</a> ໒꒱ <p></p>
+     ✧    cutestt couple!   <a href=https://github.com/callsign8802>casign</a> & <a href=https://github.com/doomed-potential>jague</a> <p></p>
+     ✧    shoutout to!
+my oomf, and <a href=https://github.com/pawsacrosstheworld>paws across the world</a> !! <p></p>
+     ✧    getting to know!
+  <a href=https://github.com/100bottlesofglue>100bottlesofglue</a>, <a href=https://github.com/Beetlesarecoolerthanme>Beetlesarecoolerthanme</a>, <a href=https://github.com/M0URNINGC0NFESSI0N>M0URNINGC0NFESSI0N</a>, <a href=https://github.com/Pathogen-Interface>Pathogen-Interface</a>
+ ( lmk if you dont want to get pinged or mentioned here by send gimmicks in strawpage. )
 <img width="100" src="https://github.com/user-attachments/assets/9246c3b2-19e0-4d94-ae04-7e20701805ff" />
 </details>
 <details>
