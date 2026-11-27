@@ -6,26 +6,19 @@
 <div align="center">
   <table>
     <tr>
-<td>   <div align="center">   $${\color{#51632c}mother's   pick     the   pieces   up}$$   <p></p>
-<div align="center"> $${\color{#51632c}broken   child     a   broken}$$ <img height="28" alt="1208193561984639036" src="https://github.com/user-attachments/assets/dba1ffc3-dc6f-4363-badf-30412a76a5d2" /> $${\color{#b7ff8a}cup}$$ <p></p>
-   <div align="center"> <img height="500" alt="Untitled144_20261118153906" src="https://github.com/user-attachments/assets/9e97056c-28ad-47ab-bea1-de467bf6bd13" /> <p></p>
-  <div align="center"> $${\color{#8EC05C}busy     being    𖹭     yours     to  ⊹     ˖   fall }$$ <p></p>
-  $${\color{#a0ff33}she / her/ any}$$   $${\color{#aaff6e}::}$$   $${\color{#4f8a32}so 468}$$   $${\color{#d2ff8a}˖᯽ ݁˖}$$  <p></p>
-  $${\color{#a0ff33}suspected:}$$       $${\color{#51632c},   ⊹   ᯽   .}$$  <img width="20" height="20" alt="917n9s" src="https://github.com/user-attachments/assets/0e01a185-6887-4568-9ab7-4307270813ee" />        $${\color{#a0ff33}adhd      ⊹      bpd}$$ <p></p>
+<td> <div align="center"> <img height="500" alt="Untitled144_20261118153906" src="https://github.com/user-attachments/assets/9e97056c-28ad-47ab-bea1-de467bf6bd13" /> <p></p>
+  <div align="center"> $${\color{#8EC05C}busy ㅤㅤ   being  ㅤㅤ  𖹭  ㅤㅤ   yours   ㅤㅤ  to ㅤㅤ ⊹   ㅤㅤ  ˖  ㅤㅤ fall }$$ <p></p>
+  $${\color{#a0ff33}sheㅤㅤ /ㅤㅤ herㅤㅤ/ㅤㅤ any}$$   $${\color{#aaff6e}::}$$ ㅤㅤㅤㅤ  $${\color{#4f8a32}so ㅤㅤ468}$$  ㅤㅤ $${\color{#d2ff8a}˖ㅤㅤ᯽ ݁ㅤㅤ˖}$$  <p></p>
+  $${\color{#a0ff33}suspected:}$$  ㅤㅤ     $${\color{#51632c}, ㅤㅤ  ⊹  ㅤㅤ ᯽  ㅤㅤ .}$$  <img width="20" height="20" alt="917n9s" src="https://github.com/user-attachments/assets/0e01a185-6887-4568-9ab7-4307270813ee" />      ㅤㅤ  $${\color{#a0ff33}adhd  ㅤㅤ    ⊹   ㅤㅤ   bpd}$$ <p></p>
      
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=316h74ok423ktneve5elfllrmlbm&redirect=true">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316h74ok423ktneve5elfllrmlbm&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&profanity=false&hide_remaster=false&bar_color=a6ff6b&bar_color_cover=false">
-  </a>
-</p>
-
-<p align="center"> $${\color{#b7ff8a}easily   tired  /  stressed   .   fast   mood   swings ⊹ ࣪ ˖}$$ <p>
-  
-<div align="center">
+    <div align="center">
   <table>
     <tr>
 <td> <details>
-<summary>  <img height="20" alt="tumblr_42228e7feab17886231976b712ea0e5f_c4a821f3_75" src="https://github.com/user-attachments/assets/85498ecf-cd3b-4131-80cd-fdc01186f049" />  $${\color{#51632c}⊹ 𝒸𝓁𝒾ck⊹ ࣪ ˖  𝓂e }$$ $${\color{#d1ff8c}𝑜𝓅eꪀ   ! }$$   </summary> 
+<summary>  <img height="20" alt="tumblr_42228e7feab17886231976b712ea0e5f_c4a821f3_75" src="https://github.com/user-attachments/assets/85498ecf-cd3b-4131-80cd-fdc01186f049" />  $${\color{#51632c}⊹ ㅤㅤ𝒸𝓁𝒾ck⊹ ࣪ㅤㅤ ˖ㅤㅤ  𝓂e }$$ $${\color{#d1ff8c}𝑜𝓅eꪀ  ㅤㅤ ! }$$   </summary> 
 </div>
 <p>
 <details>
@@ -60,8 +53,15 @@ gallery is where i can post my art, animations and things! <p></p>
 </details>
 </details>
  </tr>
+ <p align="center"> $${\color{#b7ff8a}easily ㅤㅤ  tired ㅤㅤ /  ㅤㅤstressed   ㅤㅤ.  ㅤㅤ fast   ㅤㅤmood ㅤㅤ  swings ㅤㅤ⊹ ࣪ ˖}$$ <p>
   </table>
 </div>
+  </a>
+</p>
+
+
+  
+
 
 
 
