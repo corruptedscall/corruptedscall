@@ -23,18 +23,6 @@
 <div align="center">
   <table>
     <tr>
-<td> <div align="center"> That ㅤIㅤㅤㅤ realized ㅤㅤㅤyourㅤ deepest ㅤㅤㅤdesire <p></p>
-Pick ㅤㅤupㅤ theㅤ phone,ㅤㅤㅤㅤㅤ enjoy ㅤtheㅤㅤㅤㅤㅤㅤㅤ unknown <p></p>
-   </tr>
-  </table>
-</div>
-</tr>
-  </table>
-</div>
-
-<div align="center">
-  <table>
-    <tr>
 <td> <details>
 <summary>  <img height="20" alt="tumblr_42228e7feab17886231976b712ea0e5f_c4a821f3_75" src="https://github.com/user-attachments/assets/85498ecf-cd3b-4131-80cd-fdc01186f049" />  $${\color{#51632c}ㅤ⊹ㅤ ㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
 </div>
@@ -74,5 +62,7 @@ gallery is where i can post my art, animations and things! <p></p>
  </tr>
   </table>
 </div>
+
+
 
 <p align="center"> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
