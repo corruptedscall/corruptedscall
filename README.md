@@ -11,15 +11,20 @@
   <table>
     <tr>
 <td> <details>
-<summary> ㅤㅤ<img height="20" alt="tumblr_e2b8bc8a62c269ebff9fca05a07011ae_027b73e4_75" src="https://github.com/user-attachments/assets/b919e502-4898-4907-a26b-bf502ec43e12" />
- $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$  <img height="20" alt="tumblr_295e927936553ed05cb05583fe56f0be_4102d8c1_75" src="https://github.com/user-attachments/assets/6f43a4be-04d7-4a1a-9232-61849c7c57a4" /> </summary> 
+<summary> <img height="20" alt="tumblr_e2b8bc8a62c269ebff9fca05a07011ae_027b73e4_75" src="https://github.com/user-attachments/assets/b919e502-4898-4907-a26b-bf502ec43e12" /> $${\color{#51632c}ㅤ𝒸𝓁𝒾ckㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤ    ! }$$  <img height="20" alt="tumblr_295e927936553ed05cb05583fe56f0be_4102d8c1_75" src="https://github.com/user-attachments/assets/6f43a4be-04d7-4a1a-9232-61849c7c57a4" /> </summary> 
 <br>
 <div align="center">
   <table>
     <tr>
       <td> <details>
 <summary> 𝜗ৎ $${\color{#51632c}beforeㅤ  youㅤ }$$ $${\color{#d1ff8c}interactㅤ  ! }$$   </summary>
-hi
+𐂯 > i am extremely had a memory lost and i may cannot control my behaviour.
+𐂯 > iwec when my mood reached 0% !
+𐂯 > sometimes i leave cuddle and hug, please don't take that as offense gesture, i may be busy or dealing with my friends.
+𐂯 > please don't spam boop me when my mood reached %5 !
+𐂯 > i love cuddle pile, but when someone's fully cover me i had to leave the cuddle pile.
+𐂯 > i may go cvd, nv / sv, when my moods goes 0% make sure to pay attention to my pony nickname.
+𐂯 > i may suddenly refer to myself to " we / us " when we're upset, we are not a system but it's just for me to hide myself.
 </details>
 <details>
 <summary> 𝜗ৎ $${\color{#51632c}trustedㅤ }$$ $${\color{#d1ff8c}alliancesㅤ   ! }$$   </summary> <img height="40" alt="tumblr_d542d726c0bafb508e47a93a9664f9c3_dae12be9_75" src="https://github.com/user-attachments/assets/275a092d-319d-4823-a709-ba7c3bd5484b" /> <a href=https://rentry.co/rob10xians/>the rob10xians</a> ::ㅤㅤ  <p> </p>
@@ -28,7 +33,7 @@ hi
 </details>
 <details>
 <summary> 𝜗ৎ $${\color{#51632c}aboutㅤㅤ }$$ $${\color{#d1ff8c}meㅤinㅤponytownㅤ !}$$   </summary> 
-hi
+
 </details>
 <details>
 <summary> 𝜗ৎ $${\color{#51632c}venomshankㅤ }$$ $${\color{#d1ff8c}galleryㅤ   ! }$$   </summary> 
