@@ -6,11 +6,11 @@
   <table>
     <tr>
       <td> <p align="center"> <img height="400" alt="Untitled152_20261128134423" src="https://github.com/user-attachments/assets/2991b6d7-b39d-4394-afe1-c18857b4651c" /> </p>
-        $${\color{#83b839} a  ㅤcrowㅤㅤ flewㅤㅤ pastㅤyouㅤㅤㅤㅤㅤㅤㅤandㅤㅤdroppedㅤㅤ a ㅤㅤletter.}$$
+        $${\color{#83b839} a  ㅤcrowㅤㅤ flewㅤㅤ pastㅤyouㅤㅤㅤㅤandㅤㅤdroppedㅤㅤ a ㅤㅤletter.}$$
         <div align="center">
   <table>
     <tr>
-        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}open      the}$$ ㅤ   $${\color{#b7ff52}lettersㅤ  ... ?}$$       </summary> 
+        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}openㅤㅤㅤㅤㅤㅤthe}$$ㅤㅤㅤㅤ$${\color{#b7ff52}lettersㅤㅤ... ?}$$       </summary> 
 </div>
 hi
               </tr>
