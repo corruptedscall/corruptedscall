@@ -33,7 +33,7 @@ we are not a system but it's just for me to hide myself. <p></p>
 </details>
 <details>
 <summary> 𝜗ৎ $${\color{#51632c}trustedㅤ }$$ $${\color{#d1ff8c}alliancesㅤ   ! }$$   </summary> <img height="40" alt="tumblr_d542d726c0bafb508e47a93a9664f9c3_dae12be9_75" src="https://github.com/user-attachments/assets/275a092d-319d-4823-a709-ba7c3bd5484b" /> <a href=https://rentry.co/rob10xians/>the rob10xians</a> ::ㅤㅤ  <p> </p>
-            <a href=https://github.com/corruptedscall>corruptedscall</a>ㅤㅤ  <a href=https://github.com/pwppy>pwppy</a> ㅤㅤ <a href=https://github.com/healrr>healrr</a>ㅤㅤ  <a href=https://github.com/clockworkclover>clockworkclover</a>ㅤㅤ  <a href=https://github.com/deviousduoz>deviousduoz</a>ㅤㅤ<p> </p>
+            <a href=https://github.com/TheTrueEyecollective>thetrueeyecollective</a>ㅤㅤ  <a href=https://github.com/pwppy>pwppy</a> ㅤㅤ <a href=https://github.com/healrr>healrr</a>ㅤㅤ  <a href=https://github.com/clockworkclover>clockworkclover</a>ㅤㅤ  <a href=https://github.com/deviousduoz>deviousduoz</a>ㅤㅤ<p> </p>
             <a href=https://github.com/202xyuri>202xyuri</a>ㅤㅤ  <a href=https://github.com/casino-flush>casino-flush</a>ㅤㅤ  <a href=https://github.com/prizeflush>prizeflush</a>ㅤㅤ  <a href=https://github.com/Gr1mzR0se>Gr1mzR0se</a>
 </details>
 <details>
