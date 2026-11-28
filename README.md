@@ -12,8 +12,11 @@
     <tr>
 <td> <details>
 <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
-hi
-<p>
+<br>
+<div align="center">
+  <table>
+    <tr>
+      <td>
 <details>
 <summary> <img width="10" alt="1208199077674881094" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}beforeㅤ  youㅤ }$$ $${\color{#d1ff8c}interactㅤ  ! }$$   </summary>
   hi
@@ -28,6 +31,9 @@ hi
  hi <br>
 </details>
 </details>
+        </tr>
+  </table>
+</div>
     </tr>
   </table>
 </div>
