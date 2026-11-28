@@ -6,7 +6,7 @@
   <table>
     <tr>
       <td> <p align="center"> <img height="400" alt="Untitled152_20261128134423" src="https://github.com/user-attachments/assets/2991b6d7-b39d-4394-afe1-c18857b4651c" /> </p>
-        $${\color{#83b839} a   crow flew past         you         and dropped an letter.}$$
+        $${\color{#83b839} a  ㅤcrowㅤㅤ flewㅤㅤ pastㅤyouㅤㅤㅤㅤㅤㅤㅤandㅤㅤdroppedㅤㅤ a ㅤㅤletter.}$$
         <div align="center">
   <table>
     <tr>
