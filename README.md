@@ -4,10 +4,16 @@
 <div align="center">
   <table>
     <tr>
-      <td> <img height="350" alt="Untitled152_20261128134423" src="https://github.com/user-attachments/assets/2991b6d7-b39d-4394-afe1-c18857b4651c" />
-        <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
+      <td> <p align="center"> <img height="400" alt="Untitled152_20261128134423" src="https://github.com/user-attachments/assets/2991b6d7-b39d-4394-afe1-c18857b4651c" /> </p>
+        <div align="center">
+  <table>
+    <tr>
+        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
 </div>
 hi
+              </tr>
+  </table>
+</div>
 </details> 
     </tr>
   </table>
