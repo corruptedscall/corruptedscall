@@ -10,25 +10,28 @@
         <div align="center">
   <table>
     <tr>
-        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}openㅤㅤㅤㅤthe}$$ㅤㅤㅤㅤ $${\color{#b7ff52}lettersㅤㅤ ?}$$       </summary> 
-</div>
-<div align="center">
-  <table>
-    <tr>
-      <td> <div align="center"> <details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
-<details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}dnis}$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
+<td> <details>
+<summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
+hi
+<p>
+<details>
+<summary> <img width="10" alt="1208199077674881094" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}beforeㅤ  youㅤ }$$ $${\color{#d1ff8c}interactㅤ  ! }$$   </summary>
+  hi
+</details>
+<details>
+<summary> <img width="10" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}trustedㅤ }$$ $${\color{#d1ff8c}alliancesㅤ   ! }$$   </summary> 
 hi
 </details>
-        
-<details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}alliances}$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
-hi
-</details>
-</details>
+<details>
+<summary> <img width="10" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}venomshankㅤ }$$ $${\color{#d1ff8c}galleryㅤ   ! }$$   </summary> 
 </div>
+ hi <br>
+</details>
+</details>
     </tr>
   </table>
 </div>
-              </tr>
+</tr>
   </table>
 </div>
 </details> 
