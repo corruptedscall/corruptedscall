@@ -16,16 +16,13 @@
   <table>
     <tr>
       <td> <div align="center"> <details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}ㅤ⊹ㅤㅤㅤㅤ𝒸𝓁𝒾ckㅤㅤㅤ⊹ ࣪ ˖ㅤㅤㅤ  𝓂eㅤ }$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
-hi
-</details>
-
+<br>
 <details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}dnis}$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
 hi
 </details>
         
 <details> <summary> ㅤㅤ<img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#51632c}alliances}$$ $${\color{#d1ff8c}𝑜𝓅eꪀㅤㅤ   ! }$$   </summary> 
 hi
-</details>
 </details>
 </details>
 </div>
