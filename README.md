@@ -19,11 +19,11 @@
       <td>
 <details>
 <summary> <img width="10" alt="1208199077674881094" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}beforeㅤ  youㅤ }$$ $${\color{#d1ff8c}interactㅤ  ! }$$   </summary>
-  hi
+<img height="20" alt="tumblr_d7e1720d953803d111b4b3d791b1da25_1b53cd3e_2048" src="https://github.com/user-attachments/assets/32da12bc-5169-4ac6-ac8f-ad19b32c2cd0" /> <p></p>
 </details>
 <details>
 <summary> <img width="10" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}trustedㅤ }$$ $${\color{#d1ff8c}alliancesㅤ   ! }$$   </summary> 
-<img height="20" alt="tumblr_cfca60c0bffd9d698531ce8506ee03fe_ce6dea65_75" src="https://github.com/user-attachments/assets/3b39e827-493b-4e90-9d07-2d5de6c0d415" /> <a href=https://rentry.co/rob10xians/>the rob10xians</a> ::ㅤㅤ  <p> </p>
+<img height="40" alt="tumblr_d542d726c0bafb508e47a93a9664f9c3_dae12be9_75" src="https://github.com/user-attachments/assets/275a092d-319d-4823-a709-ba7c3bd5484b" /> <a href=https://rentry.co/rob10xians/>the rob10xians</a> ::ㅤㅤ  <p> </p>
             <a href=https://github.com/corruptedscall>corruptedscall</a>ㅤㅤ  <a href=https://github.com/pwppy>pwppy</a> ㅤㅤ <a href=https://github.com/healrr>healrr</a>ㅤㅤ  <a href=https://github.com/clockworkclover>clockworkclover</a>ㅤㅤ  <a href=https://github.com/deviousduoz>deviousduoz</a>ㅤㅤ<p> </p>
             <a href=https://github.com/202xyuri>202xyuri</a>ㅤㅤ  <a href=https://github.com/casino-flush>casino-flush</a>ㅤㅤ  <a href=https://github.com/prizeflush>prizeflush</a>ㅤㅤ  <a href=https://github.com/Gr1mzR0se>Gr1mzR0se</a>
 </details>
