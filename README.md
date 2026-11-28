@@ -26,6 +26,10 @@
 hi
 </details>
 <details>
+<summary> <img width="10" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}aboutㅤ }$$ $${\color{#d1ff8c}me    in    ponytown!ㅤ   ! }$$   </summary> 
+hi
+</details>
+<details>
 <summary> <img width="10" src="https://github.com/user-attachments/assets/202b8129-6bcc-4b0f-ac05-7b866a4e2e77" /> $${\color{#51632c}venomshankㅤ }$$ $${\color{#d1ff8c}galleryㅤ   ! }$$   </summary> 
 </div>
  hi <br>
