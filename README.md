@@ -10,7 +10,7 @@
         <div align="center">
   <table>
     <tr>
-        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}openㅤㅤㅤㅤㅤㅤthe}$$ㅤㅤㅤㅤ$${\color{#b7ff52}lettersㅤㅤ... ?}$$       </summary> 
+        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}openㅤㅤㅤㅤthe}$$ㅤㅤㅤㅤ $${\color{#b7ff52}lettersㅤㅤ... ?}$$       </summary> 
 </div>
 hi
               </tr>
