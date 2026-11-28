@@ -9,7 +9,7 @@
         <div align="center">
   <table>
     <tr>
-        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}ㅤ⊹ㅤㅤㅤopenㅤㅤ⊹ ࣪ ˖ㅤㅤ  ourㅤ }$$ $${\color{#89b839}letterㅤ  ... }$$   </summary> 
+        <td> <details> <summary> <img width="10" alt="ce3c2d7d" src="https://github.com/user-attachments/assets/4b79b5bb-6d48-4c7c-b9eb-e59f77262475" /> $${\color{#83b839}ㅤ⊹ㅤㅤopenㅤㅤ⊹ ࣪ ˖ㅤㅤ  myㅤ }$$ ㅤ$${\color{#89b839}lettersㅤ truly ... }$$   </summary> 
 </div>
 hi
               </tr>
@@ -19,7 +19,6 @@ hi
     </tr>
   </table>
 </div>
-<p align="center"> <a href="https://hits.sh/github.com/corruptedscall/"><img alt="Hits" src="https://hits.sh/github.com/corruptedscall.svg?style=for-the-badge&label=BITE%20COUNT&color=7faf49"/></a> <p></p>
 
 
 <p align="center"> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
