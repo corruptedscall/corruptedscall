@@ -1,3 +1,4 @@
+[DECOR MY DAMN TREEE GREEN.](https://decomytree.net/t/mwfzZ6)
 <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤㅤ⊹ㅤㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤㅤ⊹ㅤㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a>ㅤㅤㅤ⊹ㅤㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
 <br>
 <img height="20" alt="tumblr_d7e1720d953803d111b4b3d791b1da25_1b53cd3e_2048" src="https://github.com/user-attachments/assets/32da12bc-5169-4ac6-ac8f-ad19b32c2cd0" /> <p></p>
