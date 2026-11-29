@@ -63,5 +63,7 @@ $${\color{#d1ff8c}𐂯}$$ > i may suddenly refer to myself to " we / us " when
   </table>
 </div>
 
+wallter themed github soon in my alt acc
+<img height="300" alt="tumblr_19ac5b6d83f8587717659cc6ed8e32c0_118e6b08_400" src="https://github.com/user-attachments/assets/303d79ff-99af-468c-962b-b95d8d842845" />
 
 <p align="center"> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
