@@ -16,6 +16,7 @@
       ⠀ ⠀⠀ ⠀ ⠀  $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
         ⠀  ⠀  ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
       ⠀ ⠀   ⠀⠀   $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
+          <br>
              </tr>
   </table>
 </div>
