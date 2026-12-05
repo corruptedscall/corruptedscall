@@ -24,7 +24,19 @@
     <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
- <details> <summary> $${\color{#c0ff78}boundaries⠀ &⠀ before you interact}$$ </summary>
+          <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
+              <sub>
+              > basic dni <br>
+              > under 14+ <br>
+              > nonsharing ( just iwc )
+              > T.R.A.S.H <br>
+              > ex friends / ex partner <br>
+              > boundary breakers <br>
+              </sub>
+      </details>
+    <details> <summary>  $${\color{#a6bf58}before you interact}$$ </summary>
+        <br>
+        <h3> BOUNDARIES </h3> <br>
     yes <br>
       <sub> cuddle & hug <br>
           kiss <br>
@@ -46,21 +58,13 @@
           swearing / curse <br>
       </sub>
      <br>
-     > i tend to use crying emote when i'm about to cry
-     > i sometimes goes cvd, nv and sv when i'm upset
-     > i tend to leave friend group when i feel unincluded
-     > i might lash out when my energy drained
-      </details>
-          <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
-              <sub>
-              > basic dni <br>
-              > under 14+ <br>
-              > nonsharing ( just iwc )
-              > T.R.A.S.H <br>
-              > ex friends / ex partner <br>
-              > boundary breakers <br>
-              </sub>
-      </details>
+<sub> 
+> i tend to use crying emote when i'm about to cry <br>
+> i sometimes goes cvd, nv and sv when i'm upset <br>
+> i tend to leave friend group when i feel unincluded <br>
+> i might lash out when my energy drained <br>
+</sub>
+    </details>
           <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
     man
       </details>
