@@ -3,7 +3,7 @@
     <tr>
       <td> <table>
     <tr>
-      <td> <div align="center"> <img width="300" alt="Untitled159_20261205100849" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" /> </div>
+      <td> <img width="300" alt="Untitled159_20261205100849" align="center" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" />
   </table>
 </div>
 <details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
@@ -12,10 +12,10 @@
     <tr>
       <td>
     <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
-  <sub>⠀⠀   ⠀  $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
-      ⠀ ⠀⠀ ⠀ ⠀  $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
-        ⠀  ⠀  ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
-      ⠀ ⠀   ⠀⠀   $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
+  <sub>⠀⠀ $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
+      ⠀ ⠀⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
+        ⠀   ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
+       ⠀⠀ $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
           <br>
              </tr>
   </table>
@@ -24,12 +24,18 @@
     <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
-   <div align="center"> <img width="200" alt="image" src="https://github.com/user-attachments/assets/eb237851-3353-4d4e-8111-35dfe6e29129" /> </div>
+   <div align="center"> <img width="250" alt="image" src="https://github.com/user-attachments/assets/eb237851-3353-4d4e-8111-35dfe6e29129" /> </div>
  <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
-    man
+a
       </details>
-          <details> <summary> $${\color{#a6bf58}do not interacts}$$ </summary>
-    man
+          <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
+              <sub>
+              > basic dni <br>
+              > under 14+ <br>
+              > T.R.A.S.H <br>
+              > ex friends / ex partner <br>
+              > boundary breakers <br>
+              </sub>
       </details>
           <details> <summary> $${\color{#a6bf58}information}$$ </summary>
     man
