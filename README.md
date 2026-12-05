@@ -3,7 +3,7 @@
     <tr>
       <td> <table>
     <tr>
-      <td> <img width="300" alt="Untitled159_20261205100849" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" />
+      <td> <div align="center"> <img width="300" alt="Untitled159_20261205100849" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" /> </div>
   </table>
 </div>
 <details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
