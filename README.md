@@ -8,11 +8,17 @@
 </div>
 <details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
           <br>
+     <table>
+    <tr>
+      <td>
     <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
   <sub>⠀⠀   ⠀  $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
       ⠀ ⠀⠀ ⠀ ⠀  $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
         ⠀  ⠀  ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
       ⠀ ⠀   ⠀⠀   $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
+             </tr>
+  </table>
+</div>
     <br>
     <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
