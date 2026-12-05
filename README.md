@@ -1,11 +1,23 @@
 <div align="center">
 <table>
     <tr>
-      <td> <details> <summary> $${\color{#99ad5c}ㅤ⊹ㅤ  clickㅤㅤㅤ hereㅤㅤㅤ aboutㅤ  me    ㅤ }$$  ㅤㅤ<img width="20" height="20" alt="tumblr_c055e94696adbbaa68960afa7c6a71b0_45586e85_75" src="https://github.com/user-attachments/assets/b93f9a01-0039-42b9-9dfd-79934e9dc821" /> !  </summary>
-<details> <summary> $${\color{#99ad5c}ㅤ⊹ㅤ  information    ㅤ }$$ ㅤㅤ<img width="20" height="20" alt="tumblr_c055e94696adbbaa68960afa7c6a71b0_45586e85_75" src="https://github.com/user-attachments/assets/b93f9a01-0039-42b9-9dfd-79934e9dc821" /> !  </summary>
+      <td> <table>
+    <tr>
+      <td> <img width="300" alt="Untitled159_20261205100849" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" />
+  </table>
+</div>
+<details> <summary> $${\color{#98ad57}click}$$ $${\color{#aac45a}me}$$ $${\color{#bcdb5e}for}$$ $${\color{#d4f76a}information!}$$ </summary>
+          <br>
+<details> <summary> hi </summary>
     man
       </details>
-          </details>
-    </tr>
+          <details> <summary> hi </summary>
+    man
+      </details>
+          <details> <summary> hi </summary>
+    man
+      </details>
+      </details> </td>
+   </tr>
   </table>
 </div>
