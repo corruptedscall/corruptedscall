@@ -25,7 +25,7 @@
     <br>
     <br>
  <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
-    yes
+    yes <br>
       <sub> cuddle & hug <br>
           kiss <br>
           nuzzle <br>
@@ -33,13 +33,13 @@
           cuddlepile ( chance of might leave when got fully covered ) <br>
           hide behind me <br>
       </sub>
-     <sub> ask <br>
-          cover me <br>
+      ask <br>
+          <sub> cover me <br>
           take inspo from my skin <br>
           give me a nickname <br>
      </sub>
-     <sub> no / never <br>
-          flirt <br>
+      no / never <br>
+          <sub> flirt <br>
           harrass <br>
           swearing / curse <br>
       </sub>
