@@ -11,7 +11,7 @@
     <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
   <sub>⠀  $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
       ⠀ ⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
-        ⠀ $${\color{#cfff82}take⠀ alll⠀ my⠀ luv <3 !}$$ </sub> <br>
+        ⠀ $${\color{#e2ff7a}oh scarecrow, maybe the wind knows}$$ </sub> <br>
     <br>
 <details> <summary> hi </summary>
     man
