@@ -26,20 +26,20 @@
     <br>
  <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
     yes
-      <sub> cuddle & hug 
-          kiss
-          nuzzle
-          boop ( only 5 times )
-          cuddlepile ( chance of might leave when got fully covered )
-          hide behind me
-     ask
-          cover me
-          take inspo from my skin
-          give me a nickname
-     no / never
-          flirt
-          harrass
-          swearing / curse
+      <sub> cuddle & hug <br>
+          kiss <br>
+          nuzzle <br>
+          boop ( only 5 times ) <br>
+          cuddlepile ( chance of might leave when got fully covered ) <br>
+          hide behind me <br>
+     ask <br>
+          cover me <br>
+          take inspo from my skin <br>
+          give me a nickname <br>
+     no / never <br>
+          flirt <br>
+          harrass <br>
+          swearing / curse <br>
       </sub>
       </details>
           <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
