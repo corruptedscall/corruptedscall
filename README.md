@@ -24,7 +24,7 @@
     <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
- <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
+ <details> <summary> $${\color{#c0ff78}boundaries⠀ &⠀ before you interact}$$ </summary>
     yes <br>
       <sub> cuddle & hug <br>
           kiss <br>
@@ -33,16 +33,23 @@
           cuddlepile ( chance of might leave when got fully covered ) <br>
           hide behind me <br>
       </sub>
+     <br>
       ask <br>
           <sub> cover me <br>
           take inspo from my skin <br>
           give me a nickname <br>
      </sub>
+     <br>
       no / never <br>
           <sub> flirt <br>
           harrass <br>
           swearing / curse <br>
       </sub>
+     <br>
+     > i tend to use crying emote when i'm about to cry
+     > i sometimes goes cvd, nv and sv when i'm upset
+     > i tend to leave friend group when i feel unincluded
+     > i might lash out when my energy drained
       </details>
           <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
               <sub>
