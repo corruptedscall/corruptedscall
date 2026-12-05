@@ -8,6 +8,11 @@
 </div>
 <details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
           <br>
+    <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
+  <sub>⠀  $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
+      ⠀ ⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
+        ⠀ $${\color{#cfff82}take⠀ alll⠀ my⠀ luv <3 !}$$ </sub> <br>
+    <br>
 <details> <summary> hi </summary>
     man
       </details>
