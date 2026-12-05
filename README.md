@@ -11,17 +11,20 @@
     <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
   <sub>⠀⠀   ⠀  $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
       ⠀ ⠀⠀ ⠀ ⠀  $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
-      ⠀ ⠀⠀ ⠀ ⠀    <br>
         ⠀  ⠀  ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
       ⠀ ⠀   ⠀⠀   $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
     <br>
-<details> <summary> hi </summary>
+    <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
+    <br>
+    <br>
+   <div align="center"> <img width="200" alt="image" src="https://github.com/user-attachments/assets/eb237851-3353-4d4e-8111-35dfe6e29129" /> </div>
+ <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
     man
       </details>
-          <details> <summary> hi </summary>
+          <details> <summary> $${\color{#a6bf58}do not interacts}$$ </summary>
     man
       </details>
-          <details> <summary> hi </summary>
+          <details> <summary> $${\color{#a6bf58}information}$$ </summary>
     man
       </details>
       </details> </td>
