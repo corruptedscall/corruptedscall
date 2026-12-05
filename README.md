@@ -24,20 +24,35 @@
     <img width="400" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
-   <div align="center"> <img width="250" alt="image" src="https://github.com/user-attachments/assets/eb237851-3353-4d4e-8111-35dfe6e29129" /> </div>
  <details> <summary> $${\color{#c0ff78}boundaries}$$ </summary>
-a
+    yes
+      <sub> cuddle & hug 
+          kiss
+          nuzzle
+          boop ( only 5 times )
+          cuddlepile ( chance of might leave when got fully covered )
+          hide behind me
+     ask
+          cover me
+          take inspo from my skin
+          give me a nickname
+     no / never
+          flirt
+          harrass
+          swearing / curse
+      </sub>
       </details>
           <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
               <sub>
               > basic dni <br>
               > under 14+ <br>
+              > nonsharing ( just iwc )
               > T.R.A.S.H <br>
               > ex friends / ex partner <br>
               > boundary breakers <br>
               </sub>
       </details>
-          <details> <summary> $${\color{#a6bf58}information}$$ </summary>
+          <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
     man
       </details>
       </details> </td>
