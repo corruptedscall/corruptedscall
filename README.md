@@ -32,11 +32,13 @@
           boop ( only 5 times ) <br>
           cuddlepile ( chance of might leave when got fully covered ) <br>
           hide behind me <br>
-     ask <br>
+      </sub>
+     <sub> ask <br>
           cover me <br>
           take inspo from my skin <br>
           give me a nickname <br>
-     no / never <br>
+     </sub>
+     <sub> no / never <br>
           flirt <br>
           harrass <br>
           swearing / curse <br>
