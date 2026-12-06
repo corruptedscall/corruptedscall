@@ -105,6 +105,17 @@ ok sorry, my friends who love father overseer and i are jumping when he <br>
 appears in ditf like OMG CAN THEY APPEAR IN DITF OMGGOGMGOGM <br>
 yeah you can bully me for loving a man who had no face <br>
    ily overseer omg <br>
+       overseer, yeah what chicken butt OH MY GOD I GOT SLAPPED OK THANKS <br>
+       THIS OLD REGULAR MAN BRO GTFO  <br>
+       zamn ur so pretty ims orry boy old odl odl odl <br>
+       OHADSHDOASIDWI <br>
+       WOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO <br>
+       ok <br>
+       no way you're so handsome pretty <br>
+       omg <br>
+       SHITTTTTTTTTTTTTTTTTTTTTT HIS FANART OMGGGG <br>
+       A MAN U ARE A MAN U ARE BOY. <br>
+       <img width="100" alt="image" src="https://github.com/user-attachments/assets/71a9bb73-9ea4-4df7-9924-4283014bb16c" /> <br>
    </sub>
       </details>
       </details> </td>
