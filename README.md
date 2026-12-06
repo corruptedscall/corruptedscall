@@ -92,6 +92,22 @@
               FUCKKK im so lazy to put things <br>
         shout out to : other green names, and paw! <br> </sub>
       </details>
+                  </details>
+          <details> <summary> $${\color{#a6bf58}myㅤㅤmessageㅤㅤtowardsㅤㅤfatherㅤㅤoverseer}$$ </summary>
+   <sub> hey guys have you guys like overseer, oh yeah overseer <br>
+       HE IS SO DAMN HANDSOME OH WHAT A inphernal YOU ARE my yumeships are fanther overseer <br>
+       just dni dni whoever ships father overseer with anything especially their victim omg <br>
+       whoever ships them your so disgusting <br>
+       this graphics reminds me of her omg SHES SOO <br>
+       <img width="20" alt="image" src="https://github.com/user-attachments/assets/1945f1e0-7c79-40de-972e-cac9f69daf25" /> <img width="20" alt="image" src="https://github.com/user-attachments/assets/9fdb5d2d-b73b-414a-8d7d-79c6d64d3f37" /> <img width="20" alt="image" src="https://github.com/user-attachments/assets/5ac2590c-70b6-4738-81a7-d75841a70f21" />
+<img width="20" alt="image" src="https://github.com/user-attachments/assets/6cc2def0-f4a2-4ddf-a382-e776ed77ada3" />
+<br>
+ok sorry, my friends who love father overseer and i are jumping when he <br>
+appears in ditf like OMG CAN THEY APPEAR IN DITF OMGGOGMGOGM <br>
+yeah you can bully me for loving a man who had no face <br>
+   ily overseer omg <br>
+   </sub>
+      </details>
       </details> </td>
    </tr>
   </table>
