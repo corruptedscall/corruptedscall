@@ -1,12 +1,24 @@
 color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
-<img width="100" alt="{5BFD5DD2-BA5A-4DDE-8302-8F42624EE1F7}" src="https://github.com/user-attachments/assets/1a1e2ae2-e9bd-4598-97e5-25852f4e195f" />
-
 
 <div align="center">
 <table>
     <tr>
-      <td> <img width="300" alt="Untitled159_20261205100849" align="left" src="https://github.com/user-attachments/assets/d211f32e-496d-49ff-a1d4-ff03a530b0f9" />
-
+      <td> <img width="300" alt="image" src="https://github.com/user-attachments/assets/f948519b-d0cb-4976-88d0-c043e5dd4fd3" />
+      </td>
+        <td> 
+            <br>
+            <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a> ㅤㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
+            <br>
+            <p align="center"> <a href=https://github.com/piddlesjet>✧</a> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
+<br>  </td>
+    </tr>
+</table>
+</div>
+<br>
+<div align="center">
+<table>
+    <tr>
+      <td>
 <details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
           <br>
      <table>
@@ -66,7 +78,8 @@ color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
 </sub>
     </details>
           <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
-    man
+    the r0bloxian ! [✧](https://github.com/pt-friendships) (not so sure about this.) <br>
+        shout out to : green names, paw!
       </details>
       </details> </td>
    </tr>
