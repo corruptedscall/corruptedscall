@@ -37,7 +37,7 @@
     <img width="360" alt="b72def5ca2edfd23afb2d113290626565421404b" align="center" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
-          <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
+          <details> <summary>  $${\color{#a6bf58}doㅤㅤnotㅤㅤinteracts}$$ </summary>
               <sub>
               > basic dni <br>
               > under 14+ <br>
@@ -47,7 +47,7 @@
               > boundary breakers <br>
               </sub>
       </details>
-    <details> <summary>  $${\color{#a6bf58}before you interact}$$ </summary>
+    <details> <summary>  $${\color{#a6bf58}beforeㅤㅤyouㅤㅤinteract}$$ </summary>
         <br>
         <h3> BOUNDARIES </h3> <br>
     yes <br>
@@ -71,6 +71,7 @@
           swearing / curse <br>
       </sub>
      <br>
+        <h3> information </h3>
 <sub> 
 > i tend to use crying emote when i'm about to cry <br>
 > i sometimes goes cvd, nv and sv when i'm upset <br>
@@ -79,18 +80,17 @@
 </sub>
     </details>
           <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
-    the r0bloxian ! <a href=https://github.com/pt-friendships>✧</a> (not so sure about this.) <br>
-              sword / healrr
-              ophelia / scythe
-              kaito
-              pathogen interface
-              crepedasilly
-              yeosin
-              kasper
-              elli <- THESE LOVE BIRD gotta GO BRO -> lucien
-              jay
-              FUCKKK im so lazy to put things
-        shout out to : green names, paw!
+   <sub> the r0bloxian ! <a href=https://github.com/pt-friendships>✧</a> (not so sure about this.) <br>
+              sword / healrr <br>
+              ophelia / scythe <br>
+              kaito <br>
+              pathogen interface <br>
+              yeosin <br>
+              kasper <br>
+              elli <- THESE LOVE BIRD gotta GO BRO -> lucien <br>
+              jay <br>
+              FUCKKK im so lazy to put things <br>
+        shout out to : other green names, and paw! <br> </sub>
       </details>
       </details> </td>
    </tr>
