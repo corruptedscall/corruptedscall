@@ -24,8 +24,7 @@ color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
              </tr>
   </table>
 </div>
-    <br>
-    <img width="350" alt="b72def5ca2edfd23afb2d113290626565421404b" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
+    <img width="360" alt="b72def5ca2edfd23afb2d113290626565421404b" align="center" src="https://github.com/user-attachments/assets/9e24315c-25ea-4eea-979f-89fc52aa0efe" />
     <br>
     <br>
           <details> <summary>  $${\color{#a6bf58}do⠀ not⠀ interacts}$$ </summary>
