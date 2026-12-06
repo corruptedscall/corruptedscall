@@ -1,4 +1,4 @@
-color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
+> color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
 
 <div align="center">
 <table>
@@ -7,15 +7,15 @@ color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
       </td>
         <td> 
             <br>
-            <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a> ㅤㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
+            <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a> ㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
             <br>
             <p align="center"> <a href=https://github.com/piddlesjet>✧</a> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <p></p>
 <br>  </td>
     </tr>
 </table>
 </div>
-<br>
-<div align="center">
+
+
 <table>
     <tr>
       <td>
@@ -84,4 +84,5 @@ color my [tree](https://colormytree.me/2026/01M938Q1Q8WMQ78TFRM3HV85XT)
       </details> </td>
    </tr>
   </table>
-</div>
+
+  <p align="center"> <a href="https://hits.sh/github.com/corruptedscall/"><img alt="Hits" src="https://hits.sh/github.com/corruptedscall.svg?style=for-the-badge&label=BITE%20COUNT&color=7faf49"/></a> </p>
