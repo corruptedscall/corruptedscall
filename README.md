@@ -78,7 +78,17 @@
 </sub>
     </details>
           <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
-    the r0bloxian ! [✧](https://github.com/pt-friendships) (not so sure about this.) <br>
+    the r0bloxian ! <a href=https://github.com/pt-friendships>✧</a> (not so sure about this.) <br>
+              sword / healrr
+              ophelia / scythe
+              kaito
+              pathogen interface
+              crepedasilly
+              yeosin
+              kasper
+              elli <- THESE LOVE BIRD gotta GO BRO -> lucien
+              jay
+              FUCKKK im so lazy to put things
         shout out to : green names, paw!
       </details>
       </details> </td>
