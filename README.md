@@ -15,12 +15,12 @@
 </table>
 </div>
 <br>
-<img width="200" alt="image" align="left" src="https://github.com/user-attachments/assets/aec94727-2adf-4df7-a678-445368dd6b3a" />
+<img width="300" alt="image" align="right" src="https://github.com/user-attachments/assets/aec94727-2adf-4df7-a678-445368dd6b3a" />
 <br>
 <table>
     <tr>
       <td>
-<details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  ⠀ $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$ ⠀  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  ⠀ $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
+<details> <summary> ⠀ <img width="20" alt="a4e6f305427493e8e5a582007a4ece2e2b290e7c" src="https://github.com/user-attachments/assets/a3a8a743-7be9-4f41-a8f3-b3a9090c57db" />  $${\color{#7b8c45}𝒸𝓁 𝒾c k}$$  $${\color{#a6bf58}ꪑ e}$$ ⠀ $${\color{#bcdb5e}fᨵׁׅ ꭈׁׅ}$$  $${\color{#d1f562}in ᠻꪮ᥅ꪑa tׁׅꪱׁׅ on!}$$ ⠀ </summary>
           <br>
      <table>
     <tr>
@@ -95,5 +95,5 @@
       </details> </td>
    </tr>
   </table>
-
+<br>
   <p align="center"> <a href="https://hits.sh/github.com/corruptedscall/"><img alt="Hits" src="https://hits.sh/github.com/corruptedscall.svg?style=for-the-badge&label=BITE%20COUNT&color=7faf49"/></a> </p>
