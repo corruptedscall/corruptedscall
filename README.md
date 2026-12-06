@@ -92,7 +92,6 @@
               FUCKKK im so lazy to put things <br>
         shout out to : other green names, and paw! <br> </sub>
       </details>
-                  </details>
           <details> <summary> $${\color{#a6bf58}myㅤㅤmessageㅤㅤtowardsㅤㅤfatherㅤㅤoverseer}$$ </summary>
    <sub> hey guys have you guys like overseer, oh yeah overseer <br>
        HE IS SO DAMN HANDSOME OH WHAT A inphernal YOU ARE my yumeships are fanther overseer <br>
