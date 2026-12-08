@@ -55,12 +55,13 @@
           kiss <br>
           nuzzle <br>
           boop ( only 5 times ) <br>
-          cuddlepile ( chance of might leave when got fully covered ) <br>
+          cuddlepile ( only on good mood ) <br>
           hide behind me <br>
       </sub>
      <br>
       ask <br>
           <sub> cover me <br>
+          to vent <br>
           take inspo from my skin <br>
           give me a nickname <br>
      </sub>
@@ -77,6 +78,9 @@
 > i sometimes goes cvd, nv and sv when i'm upset <br>
 > i tend to leave friend group when i feel unincluded <br>
 > i might lash out when my energy drained <br>
+> have the chance that i get startled when people c+h by sudden, no worries <br>
+    is not a bad thing! <br>
+> i am always sweet whenever my friends isn't around <br>
 </sub>
     </details>
           <details> <summary> $${\color{#a6bf58}alliances}$$ </summary>
