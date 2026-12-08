@@ -9,7 +9,7 @@
             <br>
             <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a> ㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
             <br>
-            <p align="center"> <a href=https://github.com/piddlesjet>✧</a> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <a href=https://github.com/PT-OF-CHRISTMAS>✧</a> <p></p>
+            <p align="center"> <a href=https://github.com/piddlesjet>✧</a> <a href=https://github.com/pt-everypony/>✧</a> <a href=https://github.com/herebyguilty-pt/>✧</a> <a href=https://github.com/PT-OF-CHRISTMAS>✧</a> <a href=https://github.com/pt-hall-of-fans>✧</a> <p></p>
 <br>  </td>
     </tr>
 </table>
