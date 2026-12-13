@@ -3,8 +3,8 @@
 <div align="center">
 <table>
     <tr>
-      <td> <img width="300" alt="image" src="https://github.com/user-attachments/assets/f948519b-d0cb-4976-88d0-c043e5dd4fd3" />
-      </td>
+      <th> <img height="500" alt="image-8c0e-gradientmap pro" src="https://github.com/user-attachments/assets/5de685f6-6e48-4b8a-ae2d-204aa9272764" />
+      </th>
         <td> 
             <br>
             <p align="center"> <a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>ㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a> ㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a> <p></p>
@@ -15,7 +15,6 @@
 </table>
 </div>
 <br>
-<img width="300" alt="image" align="right" src="https://github.com/user-attachments/assets/aec94727-2adf-4df7-a678-445368dd6b3a" />
 <br>
 <table>
     <tr>
@@ -23,7 +22,7 @@
      <table>
     <tr>
       <td>
-    <img height="80" alt="image" align="right" src="https://github.com/user-attachments/assets/c1b5aa2d-690d-47ba-b486-b083f07d7385" />
+<img width="80" align="right alt="image-6ef0-gradientmap pro" src="https://github.com/user-attachments/assets/bb8d2657-094b-4b7b-8b6e-784b728a669a" />
   <sub>⠀⠀ $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
       ⠀ ⠀⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
         ⠀   ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
