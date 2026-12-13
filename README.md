@@ -22,7 +22,7 @@
      <table>
     <tr>
       <td>
-<img width="80" align="right alt="image-6ef0-gradientmap pro" src="https://github.com/user-attachments/assets/bb8d2657-094b-4b7b-8b6e-784b728a669a" />
+<img width="250" align="right" alt="image-6ef0-gradientmap pro" src="https://github.com/user-attachments/assets/bb8d2657-094b-4b7b-8b6e-784b728a669a" />
   <sub>⠀⠀ $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
       ⠀ ⠀⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
         ⠀   ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
