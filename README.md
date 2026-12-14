@@ -25,8 +25,9 @@
 <img width="250" align="right" alt="image-6ef0-gradientmap pro" src="https://github.com/user-attachments/assets/bb8d2657-094b-4b7b-8b6e-784b728a669a" />
   <sub>⠀⠀ $${\color{#a6bf58} venomshank / shanks / ren⠀⠀}$$ <br>  
         ⠀   ⠀ $${\color{#a6bf58}regi⠀ claims⠀ name}$$ <br>
-        ⠀   ⠀ $${\color{#a6bf58}so 468 4w5 :: 468 INTP . EII-2Fi ELFV¹¹³³ r|l|oai   .   |M|OtIDes
-Sang-Chlor}$$ <br>
+        ⠀   ⠀ $${\color{#a6bf58}soㅤㅤ468ㅤㅤ4w5ㅤㅤ::ㅤㅤ468}$$ <br>
+      $${\color{#a6bf58}INTPㅤㅤ.ㅤㅤEII-2FiㅤㅤELFV¹¹³³}$$
+      $${\color{#a6bf58}r|l|oaiㅤㅤ.ㅤㅤ|M|OtIDesㅤㅤSang-Chlor}$$
         ⠀   ⠀ $${\color{#e2ff7a}ֺּׅ𓏽⑅⠀ ᨵׁׅh⠀ sᥴꪖ᥅ꫀᥴroᨰׁׅ,⠀ mꪖꪗ᥇e}$$ <br>
        ⠀⠀ $${\color{#5e9636} ۪𓈒 ຼ ͜𓐇˚ִִ𓈒꒱꒱}$$ $${\color{#e2ff7a} the⠀ ᨰׁׅꪱׁׅnd⠀ knows⠀ ~}$$ </sub> <br>
           <br>
