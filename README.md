@@ -2,12 +2,12 @@
     <table>
         <tr>
             <td>  <img width="330" alt="740134325-5de685f6-6e48-4b8a-ae2d-204aa9272764" src="https://github.com/user-attachments/assets/73883c64-40f8-4075-bd10-bc570d9adef6" /> </td>
-            <td> <div align="center"> <sub> $${\color{#5f821f}Top}$$ $${\color{#79a32a}pocket}$$ ㅤㅤ  $${\color{#90bf39}I'll}$$ $${\color{#aee647}try}$$ $${\color{#bdf556}a}$$ $${\color{#c3f763}trick}$$ $${\color{#cdff70}shot}$$  </sub> </div>
+            <td> <div align="center"> <img width="20" alt="venomshank.cat" src="https://github.com/user-attachments/assets/10f18bfc-3e4f-4c47-8491-a84054a4af35" /> <sub> $${\color{#5f821f}Top}$$ $${\color{#79a32a}pocket}$$ ㅤㅤ  $${\color{#90bf39}I'll}$$ $${\color{#aee647}try}$$ $${\color{#bdf556}a}$$ $${\color{#c3f763}trick}$$ $${\color{#cdff70}shot}$$  </sub> </div>
                 <br> 
    <div align="center">
      <table>
         <tr>
-            <td> <details> <summary> $${\color{#90bf39} ㅤㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
+            <td> <details> <summary> $${\color{#90bf39} ㅤ.ㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
             <br>
             information
             </details>
