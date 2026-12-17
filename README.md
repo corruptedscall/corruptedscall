@@ -20,26 +20,17 @@
                 <br>
                 <table>
                     <tr>
-                <td>$${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
+                <td> $${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
-                   Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br> 
-                       sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <br>
-                       Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip <br>
-                       ex ea commodo consequat. Duis aute irure dolor in reprehenderit <br> 
-                       in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <br> 
-                       Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia<br>
-                       deserunt mollit anim id est laborum. <br>
-                   </details> </td>
+                    <br>
+                       <sub>
+                       <details> <summary> $${\color{#90bf39}beforeㅤyouㅤinteract}$$ </summary>
+                       </details>
+                   </details> </sub> </td>
                        <tr>
                        <td> $${\color{#90bf39}pullㅤaㅤhowlㅤ𓏲 𓏺ㅤfromㅤyourㅤthroat}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}alliances}$$ </summary> 
-                       Lorem ipsum dolor sit amet, consectetur adipiscing elit, <br> 
-                       sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. <br>
-                       Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip <br>
-                       ex ea commodo consequat. Duis aute irure dolor in reprehenderit <br> 
-                       in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <br> 
-                       Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia<br>
-                       deserunt mollit anim id est laborum. <br> </details>
+                       rob11xians ♡
                     </tr>
                 </table>
             </details>
