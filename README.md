@@ -8,8 +8,8 @@
      <table>
         <tr>
             <td> <details> <summary> $${\color{#90bf39} ㅤ.ㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
-            <br>
-            information
+                <img width="300" align="center" alt="image" src="https://github.com/user-attachments/assets/4e3ba842-daf2-4f70-9a8d-5c51d8426fd3" />
+                <br>
             </details>
             </td>
         </tr>
