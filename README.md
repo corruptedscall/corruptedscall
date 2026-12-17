@@ -17,18 +17,16 @@
             <td> <details> <summary> $${\color{#90bf39} ㅤ.ㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
                 <img width="350" align="center" alt="image" src="https://github.com/user-attachments/assets/4e3ba842-daf2-4f70-9a8d-5c51d8426fd3" />
                 <br>
-  <div align="center">
-        <table>
-            <tr>
-                <td> </td><details> <summary> $${\color{#90bf39}ㅤ aboutㅤ mẹ̣ ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
-<img width="350" align="center" alt="image" src="https://github.com/user-attachments/assets/4e3ba842-daf2-4f70-9a8d-5c51d8426fd3" />
-<br>
-hi
+                <table>
+                    <tr>
+                <td> <details> <summary> $${\color{#90bf39}ㅤ aboutㅤ mẹ̣ ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
+                    <br>
+hello
+</details> 
                 </td>
-      </details>
-       </tr>
-       </table>
-       </div>
+                    </tr>
+                </table>
+            </details>
             </details>
             </td>
         </tr>
