@@ -23,15 +23,18 @@
                 <td> $${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
                     <br>
-                       <sub> <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
+                     <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
+                           <br>
                            hi
                        </details>
                        <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
+                           <br>
                            hi
                        </details>
                        <details> <summary> $${\color{#bdf556}ourㅤheadmates}$$ </summary>
+                           <br>
                            hi
-                       </details> </sub>
+                       </details>
                    </details> </td>
                        <tr>
                        <td> $${\color{#90bf39}pullㅤaㅤhowlㅤ𓏲 𓏺ㅤfromㅤyourㅤthroat}$$ </td>
@@ -49,3 +52,11 @@
         </tr>
     </table>
 </div>
+
+<details> <summary> $${\color{#90bf39}PLSㅤCLICKㅤCLICK}$$ </summary> 
+ILL BE WORKING ONT HIS LATER, IM SO WORRIED ABOUT HOW I CANT <br>
+    GET TO SEE MY GRADES N MY MOTHER ARE GOING TO BE MAD AS FUCKKKKKKKKKKKKKKKKKKKKK, <br>
+    IF I CATCH U FORK OR STEALING ANY OF MY IDEAS, GET OUTTTT. <br>
+also im so interested making github freely so <br>
+    whoever want free githubs contact me reenzzsh in discord im very eager... <br>
+</details>
