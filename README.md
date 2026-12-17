@@ -23,10 +23,16 @@
                 <td> $${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
                     <br>
-                       <sub>
-                       <details> <summary> $${\color{#90bf39}beforeㅤyouㅤinteract}$$ </summary>
+                       <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
+                           hi
                        </details>
-                   </details> </sub> </td>
+                       <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
+                           hi
+                       </details>
+                       <details> <summary> $${\color{#bdf556}ourㅤheadmates}$$ </summary>
+                           hi
+                       </details>
+                   </details> </td>
                        <tr>
                        <td> $${\color{#90bf39}pullㅤaㅤhowlㅤ𓏲 𓏺ㅤfromㅤyourㅤthroat}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}alliances}$$ </summary> 
