@@ -20,19 +20,10 @@
                 <br>
                 <table>
                     <tr>
-                <td> <details>ㅤ ㅤ ㅤ ㅤ  <summary> <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤ $${\color{#90bf39}ㅤ aboutㅤ mẹ̣ ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
-                    <br>
-hello
-</details> 
-                    <details> <summary> ㅤ <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤㅤ  $${\color{#90bf39}ㅤ alliancesㅤ ( ˘͈ ᵕ ˘͈♡) ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
-                    <br>
-hello
-</details> 
-                    <details> <summary> ㅤ ㅤ <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤ $${\color{#90bf39}  galleriesㅤ mẹ̣ ! ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
-                    <br>
-hello
-</details> 
-                </td>
+                <td> <details> <summary> $${\color{#90bf39}about me}$$ </summary> </td>
+                   <td> <details> <summary> $${\color{#90bf39}alliances}$$ </summary> </td>
+                       <td> <details> <summary> $${\color{#90bf39}information}$$ </summary> </td>
+                          <td>  <details> <summary> $${\color{#90bf39}galleries}$$ </summary> </td>
                     </tr>
                 </table>
             </details>
