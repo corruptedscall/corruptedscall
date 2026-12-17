@@ -17,9 +17,18 @@
             <td> <details> <summary> $${\color{#90bf39} ㅤ.ㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
                 <img width="350" align="center" alt="image" src="https://github.com/user-attachments/assets/4e3ba842-daf2-4f70-9a8d-5c51d8426fd3" />
                 <br>
+                <br>
                 <table>
                     <tr>
-                <td> <details> <summary> $${\color{#90bf39}ㅤ aboutㅤ mẹ̣ ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
+                <td> <details>ㅤ ㅤ ㅤ ㅤ  <summary> <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤ $${\color{#90bf39}ㅤ aboutㅤ mẹ̣ ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
+                    <br>
+hello
+</details> 
+                    <details> <summary> ㅤ <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤㅤ  $${\color{#90bf39}ㅤ alliancesㅤ ( ˘͈ ᵕ ˘͈♡) ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
+                    <br>
+hello
+</details> 
+                    <details> <summary> ㅤ ㅤ <img width="20" alt="08ad41e264922159d26c9ecceb0779735a615e99" src="https://github.com/user-attachments/assets/c48d1085-2883-4d3c-92c3-666504036716" /> ㅤ $${\color{#90bf39}  galleriesㅤ mẹ̣ ! ㅤ 𓏫   ͜͝ | ྀི}$$ </summary>
                     <br>
 hello
 </details> 
