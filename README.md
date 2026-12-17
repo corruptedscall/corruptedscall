@@ -21,9 +21,9 @@
                 <table>
                     <tr>
                 <td> $${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
-                   <td> <sub> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
+                   <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
                     <br>
-                       <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
+                       <sub> <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
                            hi
                        </details>
                        <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
