@@ -21,7 +21,7 @@
                 <table>
                     <tr>
                 <td> $${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
-                   <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
+                   <td> <sub> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> 
                     <br>
                        <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
                            hi
@@ -31,7 +31,7 @@
                        </details>
                        <details> <summary> $${\color{#bdf556}ourㅤheadmates}$$ </summary>
                            hi
-                       </details>
+                       </details> </sub>
                    </details> </td>
                        <tr>
                        <td> $${\color{#90bf39}pullㅤaㅤhowlㅤ𓏲 𓏺ㅤfromㅤyourㅤthroat}$$ </td>
