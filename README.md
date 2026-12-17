@@ -7,10 +7,11 @@
    <div align="center">
      <table>
         <tr>
-            <td> <details> <summary> $${\color{#90bf39} ㅤㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
+            <td> <sub> <details> <summary> $${\color{#90bf39} ㅤㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
             <br>
             information
             </details>
+            </sub>
             </td>
         </tr>
      </table>
