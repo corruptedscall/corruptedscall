@@ -20,10 +20,8 @@
                 <br>
                 <table>
                     <tr>
-                <td> <details> <summary> $${\color{#90bf39}about me}$$ </summary> </td>
-                   <td> <details> <summary> $${\color{#90bf39}alliances}$$ </summary> </td>
-                       <td> <details> <summary> $${\color{#90bf39}information}$$ </summary> </td>
-                          <td>  <details> <summary> $${\color{#90bf39}galleries}$$ </summary> </td>
+                <td>$${\color{#90bf39}makeㅤaㅤgrinㅤ𓏲 𓏺ㅤlikeㅤaㅤwolf}$$ </td>
+                   <td> <details> <summary> $${\color{#90bf39}aboutㅤme}$$ </summary> </td>
                     </tr>
                 </table>
             </details>
