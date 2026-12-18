@@ -25,7 +25,9 @@
                     <br>
                      <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
                            <br>
-                           hi
+                           > c+h are open unless i'm with my friend! <br>
+                         > i am a SYS so please do not take us as <br>
+                         some roleplay character or troll. <br>
                        </details>
                        <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
                            <br>
