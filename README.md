@@ -25,19 +25,32 @@
                      <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
                            <br>
                            > c+h are open unless we are with our dear little friend! <br>
-                         > we are a SYS so please do not take us as <br>
-                         some roleplay character or troll. <br>
-                         > we are sensitive with some topics or even suggestive, <br>
-                         we rather friend only or having a nice talk. <br>
+                         > please make sure you realize we are DID / SYS, <br>
+                         not some kind of roleplay accounts! <br>
+                         > please always iwc, iwec , iwvec unless close friend <br>
+                         > we sometimes experience amnesia <br>
+                         and memory gaps so please be patient. <br>
+                         > don't talk about uncomfy topics around us, <br>
+                         we are very sensitive with it. <br>
+                         > always pay attention to my pt status! <br> 
+                         to easily see whos fronting of course! <br>
+                         each alters has their typing quirks so pay attention. <br>
+                         > we sometimes use sv, nv, around our <br>
+                         nicknames when we're upset. <br>
+                         > we love talking about our interest! <br>
+                         sometimes some of us find it boring <br>
+                         to talk about our interest... <br>
                          > 
                        </details>
                        <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
                            <br>
-                           hi
-                       </details>
-                       <details> <summary> $${\color{#bdf556}ourㅤheadmates}$$ </summary>
-                           <br>
-                           hi
+                           > under 14- <br>
+                           > basic dni <br>
+                           > t.r.a.s.h <br>
+                           > ex friend / partner <br>
+                           > problematic people <br>
+                           > rude people <br>
+                           > boundary breaker <br>
                        </details>
                    </details> </td>
                        <tr>
@@ -57,10 +70,4 @@
     </table>
 </div>
 
-<details> <summary> $${\color{#90bf39}PLSㅤCLICKㅤCLICK}$$ </summary> 
-ILL BE WORKING ONT HIS LATER, IM SO WORRIED ABOUT HOW I CANT <br>
-    GET TO SEE MY GRADES N MY MOTHER ARE GOING TO BE MAD AS FUCKKKKKKKKKKKKKKKKKKKKK, <br>
-    IF I CATCH U FORK OR STEALING ANY OF MY IDEAS, GET OUTTTT. <br>
-also im so interested making github freely so <br>
-    whoever want free githubs contact me reenzzsh in discord im very eager... <br>
-</details>
+hi i just peeking at those movie/marvel arena jsut to afkfarming, i love phighting, i lvoe doom tho
