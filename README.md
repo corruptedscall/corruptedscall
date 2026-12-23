@@ -15,7 +15,6 @@
      <table>
         <tr> 
             <td> <details> <summary> $${\color{#90bf39} ㅤ.ㅤꫀ᥊𝓉ℯ𝓃𝒹ꫀᦔ ۫ ㅤㅤ♡֯͜͜ㅤㅤ𓏲 𓏺ㅤ}$$ </summary>
-                <img width="350" align="center" alt="image" src="https://github.com/user-attachments/assets/4e3ba842-daf2-4f70-9a8d-5c51d8426fd3" />
                 <br>
                 <br>
                 <table>
@@ -25,9 +24,12 @@
                     <br>
                      <details> <summary> $${\color{#bdf556}beforeㅤyouㅤinteract}$$ </summary>
                            <br>
-                           > c+h are open unless i'm with my friend! <br>
-                         > i am a SYS so please do not take us as <br>
+                           > c+h are open unless we are with our dear little friend! <br>
+                         > we are a SYS so please do not take us as <br>
                          some roleplay character or troll. <br>
+                         > we are sensitive with some topics or even suggestive, <br>
+                         we rather friend only or having a nice talk. <br>
+                         > 
                        </details>
                        <details> <summary> $${\color{#bdf556}doㅤnotㅤinteracts}$$ </summary>
                            <br>
