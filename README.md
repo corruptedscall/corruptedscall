@@ -7,7 +7,7 @@
                 <div align="center">
                 <a href="https://hits.sh/github.com/corruptedscall/"><img alt="Hits" src="https://hits.sh/github.com/corruptedscall.svg?style=for-the-badge&label=%E3%85%A4%20%EA%AA%86%E0%A7%8E%E3%85%A4%20%20.%20%20%E3%85%A4%20infected%E3%85%A4&extraCount=1859&color=79b233&labelColor=41443a"/></a> </div>
                 <br>
-                <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a>ㅤㅤ<a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤㅤ<a href=https://corruptedscall.atabook.org/>新book</a>ㅤㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a>ㅤㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>
+                <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a>ㅤ<a href=https://corruptedcalls.straw.page/>strawpage</a>ㅤ<a href=https://corruptedscall.atabook.org/>新book</a>ㅤ<a href=https://guns.lol/corruptedscall/>guns.lol</a>ㅤ<a href=https://en.pronouns.page/@corruptedscall/>en.pronouns</a>
                 <br> 
                 <br>
                 <br>
@@ -56,7 +56,10 @@
                        <tr>
                        <td> $${\color{#90bf39}pullㅤaㅤhowlㅤ𓏲 𓏺ㅤfromㅤyourㅤthroat}$$ </td>
                    <td> <details> <summary> $${\color{#90bf39}alliances}$$ </summary> 
-                       rob11xians ♡
+                       rob11xians ♡ <br>
+                       <br>
+                       bro ignore these, is a placeholder <br>
+                       <a href=https://github.com/pinklampshade>fronting</a> <a href=https://github.com/prizeflush>fronting</a> <a href=https://github.com/casino-flush>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a> <a href=https://pluralkit.xyz/f/cbxfpy?s=y/>fronting</a>
                     </tr>
                 </table>
             </details>
