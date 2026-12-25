@@ -73,4 +73,11 @@
     </table>
 </div>
 
-hi i just peeking at those movie/marvel arena jsut to afkfarming, i love phighting, i lvoe doom tho
+hi i just peeking at those movie/marvel arena jsut to afkfarming, i love phighting, i love dr.doom tho <br>
+<br>
+merry christmas everyone and my friends greenames or oomf or moots, we will hope n wish to int more! <br>
+check out my sona :) <br>
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/b7cf29e1-87ae-441e-81d2-0450f2b14317" /> <img width="30" alt="image" src="https://github.com/user-attachments/assets/3df5b6f7-1f03-4cdc-9645-2e5783bc85b9" /> <br>
+thanks kiki for the chibi sephy :) <br>
+
+
